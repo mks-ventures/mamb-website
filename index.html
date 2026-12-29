@@ -48,49 +48,42 @@
     <section class="hero" aria-labelledby="headline">
       <img class="prism" src="assets/prism-wide.webp"
            srcset="assets/prism-mid.webp 1152w, assets/prism-wide.webp 1881w"
-           sizes="(max-width: 720px) 192vw, (max-width: 1000px) 115vw, 100vw"
+           sizes="(max-width: 680px) 185vw, (max-width: 1080px) 850px, (max-width: 1400px) 76vw, 1060px"
            width="1881" height="836" alt="" fetchpriority="high">
       <div class="hero-copy wrap">
-        <h1 id="headline">Capital with<br> conviction.</h1>
+        <h1 id="headline">Capital with <span>conviction.</span></h1>
         <p>MAMB Ventures is a venture capital and holding company. We invest early and work alongside founders for the long term.</p>
-        <a class="button" href="#approach">Our approach
-          <svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg>
-        </a>
+        <div class="hero-actions">
+          <a class="button" href="#approach">Our approach
+            <svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+          <a class="text-link" href="#partners">Partners
+            <svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg>
+          </a>
+        </div>
       </div>
     </section>
 
     <section class="partners wrap" id="partners" aria-labelledby="partners-title">
-      <div class="partners-heading">
-        <h2 id="partners-title">Business partners</h2>
-        <div class="partner-actions" hidden>
-          <button class="toggle" type="button" aria-controls="publishers" aria-expanded="false">View all</button>
-          <button class="round previous" type="button" aria-label="Previous partners" aria-controls="publishers">
-            <svg class="arrow left" aria-hidden="true"><use href="#arrow"/></svg>
-          </button>
-          <button class="round next" type="button" aria-label="Next partners" aria-controls="publishers">
-            <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
-          </button>
-        </div>
-      </div>
-      <ul class="publishers" id="publishers" role="list" aria-label="Business partner logos">
+      <h2 id="partners-title">Business partners</h2>
+      <ul class="publishers" role="list" aria-labelledby="partners-title">
         <li><img src="logos/hindustan-times.svg" alt="Hindustan Times"></li>
         <li><img src="logos/hindustan-hindi.png" alt="Hindustan Hindi"></li>
         <li><img src="logos/mint.svg" alt="Mint"></li>
         <li><img src="logos/dainik-jagran.jpg" alt="Dainik Jagran"></li>
         <li><img src="logos/the-hindu.svg" alt="The Hindu"></li>
-        <li><img src="logos/navodaya-times.jpg" alt="Navodaya Times" loading="lazy"></li>
-        <li><img src="logos/amar-ujala.png" alt="Amar Ujala" loading="lazy"></li>
-        <li><img src="logos/dainik-bhaskar.svg" alt="Dainik Bhaskar" loading="lazy"></li>
-        <li><img src="logos/indian-express.svg" alt="Indian Express" loading="lazy"></li>
-        <li><img src="logos/dinakaran.svg" alt="Dinakaran" loading="lazy"></li>
-        <li><img src="logos/dainik-tribune.gif" alt="Dainik Tribune" loading="lazy"></li>
-        <li><img src="logos/pioneer.jpg" alt="Pioneer" loading="lazy"></li>
-        <li><img src="logos/punjab-kesari.png" alt="Punjab Kesari" loading="lazy"></li>
-        <li><img src="logos/business-line.svg" alt="Business Line" loading="lazy"></li>
-        <li><img src="logos/gurgaon-mail.png?v=2" alt="Gurgaon Mail" loading="lazy"></li>
-        <li><img src="logos/financial-express.svg" alt="Financial Express" loading="lazy"></li>
+        <li><img src="logos/navodaya-times.jpg" alt="Navodaya Times"></li>
+        <li><img src="logos/amar-ujala.png" alt="Amar Ujala"></li>
+        <li><img src="logos/dainik-bhaskar.svg" alt="Dainik Bhaskar"></li>
+        <li><img src="logos/indian-express.svg" alt="Indian Express"></li>
+        <li><img src="logos/dinakaran.svg" alt="Dinakaran"></li>
+        <li><img src="logos/dainik-tribune.gif" alt="Dainik Tribune"></li>
+        <li><img src="logos/pioneer.jpg" alt="Pioneer"></li>
+        <li><img src="logos/punjab-kesari.png" alt="Punjab Kesari"></li>
+        <li><img src="logos/business-line.svg" alt="Business Line"></li>
+        <li><img src="logos/gurgaon-mail.png?v=2" alt="Gurgaon Mail"></li>
+        <li><img src="logos/financial-express.svg" alt="Financial Express"></li>
       </ul>
-      <span class="sr-only" role="status"></span>
     </section>
 
     <section class="approach" id="approach" aria-labelledby="approach-title">
@@ -99,15 +92,15 @@
         <dl>
           <div>
             <dt>Early stage</dt>
-            <dd>We invest early, while founders are still shaping the idea behind a company.</dd>
+            <dd>We back founders while they’re still shaping their idea.</dd>
           </div>
           <div>
             <dt>Long horizon</dt>
-            <dd>We stay invested for years, giving teams time to build the business they set out to create.</dd>
+            <dd>We stay invested for years so teams have time to build.</dd>
           </div>
           <div>
             <dt>Founders first</dt>
-            <dd>We get to know the people behind the plan and work alongside them as their business grows.</dd>
+            <dd>We work alongside founders as their plans and businesses evolve.</dd>
           </div>
         </dl>
       </div>
@@ -121,7 +114,7 @@
             Vendor Portal by MAMB
           </h2>
           <p>Check your daily newspaper supply and balance, view statements and message the MAMB office.</p>
-          <p class="eligibility" id="eligibility">The Android app is in closed testing. To join, use an approved Google account with India as your Google Play country.</p>
+          <p class="eligibility" id="eligibility">For the closed Android test, use an approved Google account with India set as your Google Play country.</p>
           <div class="app-actions">
             <a class="button" href="https://play.google.com/apps/testing/com.mambventures.vendorportal" aria-describedby="eligibility">
               Join the Android test
