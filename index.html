@@ -1,81 +1,152 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mamb Ventures</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap&subset=latin" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAMB Ventures — Venture capital and holding company</title>
+  <meta name="description" content="MAMB Ventures invests early and works alongside founders for the long term. Meet our business partners or access Vendor Portal by MAMB.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://mambventures.in/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/sourceserif4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/hankengrotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="diamond" viewBox="0 0 48 48">
+      <path d="M24 3 45 24 24 45 3 24Z" stroke-width="2.5"/>
+      <path d="M3 24h42" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M3 12h17m-7.5-7.5L20 12l-7.5 7.5"/>
+    </symbol>
+  </svg>
 
-  <nav>
-    <img src="logo.svg" alt="Mamb Ventures" class="logo" />
-    <span class="nav-year">Since 1965</span>
-  </nav>
+  <header class="masthead wrap">
+    <div class="identity">
+      <a class="brand" href="#top" aria-label="MAMB Ventures home">
+        <svg class="mark" aria-hidden="true"><use href="#diamond"/></svg>
+        <span>MAMB Ventures</span>
+      </a>
+      <span class="established">Since 1965</span>
+    </div>
+    <nav aria-label="Main">
+      <a class="section-link" href="#approach">Our approach</a>
+      <a class="section-link" href="#partners">Partners</a>
+      <a class="app-link" href="#android" aria-label="Android app for vendors">
+        <img src="assets/vendor-portal.png" width="44" height="44" alt="">
+        Android app
+        <svg class="arrow diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+      </a>
+    </nav>
+  </header>
 
-  <main>
-
-    <section class="hero">
-      <div class="hero-content">
-        <h1>Capital with<br><em>conviction.</em></h1>
-        <p class="bio">
-          Mamb Ventures is a venture capital and holding company built on a simple belief: the best returns come from backing the right people early and staying in their corner for the long run. We invest at the frontier, hold with patience, and work alongside founders who are building something that matters.
-        </p>
-      </div>
-      <div class="hero-graphic">
-        <img src="logos/hero-graphic.png" alt="Growth Graphic" />
-      </div>
-    </section>
-
-    <hr />
-
-    <section class="focus">
-      <div class="focus-item">
-        <h3>Early Stage</h3>
-        <p>We enter early, when the thesis is still forming and conviction is the only real edge.</p>
-      </div>
-      <div class="focus-item">
-        <h3>Long Horizon</h3>
-        <p>We hold companies, not positions. Our timeline is measured in years, not quarters.</p>
-      </div>
-      <div class="focus-item">
-        <h3>Founder-First</h3>
-        <p>We back people before we back plans. Operators who've been in the room know what it takes.</p>
-      </div>
-    </section>
-
-    <hr />
-
-    <section class="press">
-      <h3>Business Partners</h3>
-      <div class="press-grid">
-        <img src="logos/hindustan-times.svg" alt="Hindustan Times" />
-        <img src="logos/hindustan-hindi.png" alt="Hindustan Hindi" />
-        <img src="logos/mint.svg" alt="Mint" />
-        <img src="logos/dainik-jagran.jpg" alt="Dainik Jagran" class="lg-logo" />
-        <img src="logos/the-hindu.svg" alt="The Hindu" />
-        <img src="logos/navodaya-times.jpg" alt="Navodaya Times" />
-        <img src="logos/amar-ujala.png" alt="Amar Ujala" />
-        <img src="logos/dainik-bhaskar.svg" alt="Dainik Bhaskar" />
-        <img src="logos/indian-express.svg" alt="Indian Express" />
-        <img src="logos/dinakaran.svg" alt="Dinakaran" />
-        <img src="logos/dainik-tribune.gif" alt="Dainik Tribune" />
-        <img src="logos/pioneer.jpg" alt="Pioneer" />
-        <img src="logos/punjab-kesari.png" alt="Punjab Kesari" />
-        <img src="logos/business-line.svg" alt="Business Line" />
-        <img src="logos/gurgaon-mail.png?v=2" alt="Gurgaon Mail" />
-        <img src="logos/financial-express.svg" alt="Financial Express" />
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <img class="prism" src="assets/prism-wide.webp"
+           srcset="assets/prism-mid.webp 1152w, assets/prism-wide.webp 1881w"
+           sizes="(max-width: 720px) 192vw, (max-width: 1000px) 115vw, 100vw"
+           width="1881" height="836" alt="" fetchpriority="high">
+      <div class="hero-copy wrap">
+        <h1 id="headline">Capital with<br> conviction.</h1>
+        <p>MAMB Ventures is a venture capital and holding company. We invest early and work alongside founders for the long term.</p>
+        <a class="button" href="#approach">Our approach
+          <svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg>
+        </a>
       </div>
     </section>
 
+    <section class="partners wrap" id="partners" aria-labelledby="partners-title">
+      <div class="partners-heading">
+        <h2 id="partners-title">Business partners</h2>
+        <div class="partner-actions" hidden>
+          <button class="toggle" type="button" aria-controls="publishers" aria-expanded="false">View all</button>
+          <button class="round previous" type="button" aria-label="Previous partners" aria-controls="publishers">
+            <svg class="arrow left" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+          <button class="round next" type="button" aria-label="Next partners" aria-controls="publishers">
+            <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg>
+          </button>
+        </div>
+      </div>
+      <ul class="publishers" id="publishers" role="list" aria-label="Business partner logos">
+        <li><img src="logos/hindustan-times.svg" alt="Hindustan Times"></li>
+        <li><img src="logos/hindustan-hindi.png" alt="Hindustan Hindi"></li>
+        <li><img src="logos/mint.svg" alt="Mint"></li>
+        <li><img src="logos/dainik-jagran.jpg" alt="Dainik Jagran"></li>
+        <li><img src="logos/the-hindu.svg" alt="The Hindu"></li>
+        <li><img src="logos/navodaya-times.jpg" alt="Navodaya Times" loading="lazy"></li>
+        <li><img src="logos/amar-ujala.png" alt="Amar Ujala" loading="lazy"></li>
+        <li><img src="logos/dainik-bhaskar.svg" alt="Dainik Bhaskar" loading="lazy"></li>
+        <li><img src="logos/indian-express.svg" alt="Indian Express" loading="lazy"></li>
+        <li><img src="logos/dinakaran.svg" alt="Dinakaran" loading="lazy"></li>
+        <li><img src="logos/dainik-tribune.gif" alt="Dainik Tribune" loading="lazy"></li>
+        <li><img src="logos/pioneer.jpg" alt="Pioneer" loading="lazy"></li>
+        <li><img src="logos/punjab-kesari.png" alt="Punjab Kesari" loading="lazy"></li>
+        <li><img src="logos/business-line.svg" alt="Business Line" loading="lazy"></li>
+        <li><img src="logos/gurgaon-mail.png?v=2" alt="Gurgaon Mail" loading="lazy"></li>
+        <li><img src="logos/financial-express.svg" alt="Financial Express" loading="lazy"></li>
+      </ul>
+      <span class="sr-only" role="status"></span>
+    </section>
+
+    <section class="approach" id="approach" aria-labelledby="approach-title">
+      <div class="approach-content wrap">
+        <h2 id="approach-title">Our approach</h2>
+        <dl>
+          <div>
+            <dt>Early stage</dt>
+            <dd>We invest early, while founders are still shaping the idea behind a company.</dd>
+          </div>
+          <div>
+            <dt>Long horizon</dt>
+            <dd>We stay invested for years, giving teams time to build the business they set out to create.</dd>
+          </div>
+          <div>
+            <dt>Founders first</dt>
+            <dd>We get to know the people behind the plan and work alongside them as their business grows.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="android" id="android" aria-labelledby="app-title">
+      <div class="app-content wrap">
+        <div class="app-copy">
+          <h2 id="app-title">
+            <img src="assets/vendor-portal.png" alt="" width="88" height="88">
+            Vendor Portal by MAMB
+          </h2>
+          <p>Check your daily newspaper supply and balance, view statements and message the MAMB office.</p>
+          <p class="eligibility" id="eligibility">The Android app is in closed testing. To join, use an approved Google account with India as your Google Play country.</p>
+          <div class="app-actions">
+            <a class="button" href="https://play.google.com/apps/testing/com.mambventures.vendorportal" aria-describedby="eligibility">
+              Join the Android test
+              <svg class="arrow diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+            <a class="text-link" href="https://control.mambventures.in/vendor-portal">
+              Open in browser
+              <svg class="arrow diagonal" aria-hidden="true"><use href="#arrow"/></svg>
+            </a>
+          </div>
+        </div>
+        <figure class="scan">
+          <img src="assets/google-play-test.svg" width="196" height="196" alt="QR code for the same Google Play test">
+          <figcaption>Scan to join on Google Play</figcaption>
+        </figure>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <span>&copy; 1965&ndash;2026 Mamb Ventures</span>
+  <footer class="wrap">
+    <small>© 1965–<span id="year">2026</span> MAMB Ventures</small>
+    <a class="text-link" href="https://control.mambventures.in/vendor-portal/privacy">Vendor Portal privacy</a>
+    <a class="text-link" href="#top">Back to top
+      <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg>
+    </a>
   </footer>
-
 </body>
 </html>
